@@ -1,6 +1,6 @@
 # Welcome to the Byte2Green's wiki!
 
-Table of Content 
+## Table of Content 
 
 [Meet the team](https://github.com/HZ-ICT-2324/fpr-team06/wiki/1.-Meet-the-team)
 
