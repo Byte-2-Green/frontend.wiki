@@ -2,7 +2,7 @@
 
 ## Table of Content 
 
-[Meet the team](https://github.com/HZ-ICT-2324/fpr-team06/wiki/1.-Meet-the-team)
+[Meet the team](https://github.com/Byte-2-Green/frontend/wiki/1.-Meet-the-team)
 
 [Structure](https://github.com/Byte-2-Green/frontend/wiki/2.-Structure)
 
